@@ -1,0 +1,14 @@
+{
+  "name": "psychologist-website",
+  "version": "1.0.0",
+  "description": "Сайт психолога с обратной связью через Telegram-бот",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "dotenv": "^16.4.0"
+  }
+}
