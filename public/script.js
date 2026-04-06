@@ -129,7 +129,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         // Show loading
         btnText.hidden = true;
-        btnLoader.hidden = false;
+        btnLoader.style.display = 'flex';
         submitBtn.disabled = true;
 
         try {
@@ -157,7 +157,7 @@ document.addEventListener('DOMContentLoaded', () => {
             alert('Ошибка сети. Проверьте подключение и попробуйте снова.');
         } finally {
             btnText.hidden = false;
-            btnLoader.hidden = true;
+            btnLoader.style.display = 'none';
             submitBtn.disabled = false;
         }
     });
